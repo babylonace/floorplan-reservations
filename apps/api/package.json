@@ -9,7 +9,7 @@
     "dev": "tsx watch src/server.ts"
   },
   "dependencies": {
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/rate-limit": "^11.3.0",
     "@fastify/static": "^10.1.10",
     "@fastify/swagger": "^9.9.3",
     "@floorplan-reservations/engine": "0.1.0",
